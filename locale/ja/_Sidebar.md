@@ -1,3 +1,3 @@
-[[History|History]]
+[[更新履歴|History]]
 
 ***
