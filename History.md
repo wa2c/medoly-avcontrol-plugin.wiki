@@ -1,6 +1,6 @@
 # History
 
-### 2021-01-15 Ver. 1.0.1
+### 2021-01-16 Ver. 1.0.1
 
   * Fix a bug not available on Android 10 and above
 

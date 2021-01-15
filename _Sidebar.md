@@ -1,3 +1,6 @@
-[[History-ja|History]]
+[[Home|Home]]
 
 ***
+
+[[History|History]]
+[[Privacy Policy|Privacy-Policy]]
