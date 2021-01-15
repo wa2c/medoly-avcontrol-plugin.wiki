@@ -2,5 +2,5 @@
 
 ***
 
-[[History|History]]
-[[Privacy Policy|Privacy-Policy]]
+* [[History|History]]
+* [[Privacy Policy|Privacy-Policy]]

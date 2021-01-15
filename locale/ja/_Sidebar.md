@@ -2,5 +2,5 @@
 
 ***
 
-[[更新履歴|History-ja]]  
-[[プライバシーポリシー|Privacy-Policy-ja]]
+* [[更新履歴|History-ja]]  
+* [[プライバシーポリシー|Privacy-Policy-ja]]
